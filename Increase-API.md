@@ -22,7 +22,7 @@ Query parameters
 | per_page  | Integer  | Cantidad de elementos por pagina   |
 
 
-<code>curl --location --request GET 'http://{host}/api/v1/clients?page=1&per_page=5&fields=email,external_client_id,id'</code>
+<code>curl --location --request GET '{HOST_API}/api/v1/clients?page=1&per_page=5&fields=email,external_client_id,id'</code>
 
 #### Ejemplo de respuesta
 ```
@@ -77,7 +77,7 @@ Query parameters
 - **Método**: GET
 - **URL**: {ambiente}/api/v1/clients/:external_client_id/payments
 
-<code>curl --location --request GET '{HOST}/api/v1/clients/d4fdeb3eb0d947c8ae9b1116fdb1a944/payments' \
+<code>curl --location --request GET '{HOST_API}/api/v1/clients/d4fdeb3eb0d947c8ae9b1116fdb1a944/payments' \
 --header 'Authorization: Bearer TOKEN'</code>
 
 #### Ejemplo de respuesta
@@ -110,6 +110,71 @@ Query parameters
             "created_at": "2020-12-05T13:44:02.634-03:00",
             "updated_at": "2020-12-05T13:44:02.634-03:00"
         }
+       ...
+     ]
+}
+```
+
+## Obtener Transacciones
+
+- **Método**: GET
+- **URL**: {ambiente}/api/v1/clients/:external_client_id/payments/:external_paymeny_id/transactions
+
+<code>curl --location --request GET '{HOST_API}/api/v1/clients/d4fdeb3eb0d947c8ae9b1116fdb1a944/payments/827294fa1b1b42e3bcfd992c1c7b455b/transactions' \
+--header 'Authorization: Bearer TOKEN'</code>
+
+#### Ejemplo de respuesta
+
+```
+{
+    "status": "success",
+    "code": 200,
+    "data": [
+        {
+            "id": 1,
+            "amount": 6194336.0,
+            "approved": true,
+            "payment_id": 1,
+            "external_transaction_id": "52532da04e9f4e58af56886fe4a2a857",
+            "created_at": "2020-12-05T13:43:02.172-03:00",
+            "updated_at": "2020-12-05T13:43:02.172-03:00"
+        },
+        {
+            "id": 2,
+            "amount": 8901304.0,
+            "approved": true,
+            "payment_id": 1,
+            "external_transaction_id": "79cc0b9cccd248ccb795443e47bd0363",
+            "created_at": "2020-12-05T13:43:02.173-03:00",
+            "updated_at": "2020-12-05T13:43:02.173-03:00"
+        },
+        {
+            "id": 3,
+            "amount": 5289018.0,
+            "approved": true,
+            "payment_id": 1,
+            "external_transaction_id": "fdb29b5633b04c8189605a3d81b0533d",
+            "created_at": "2020-12-05T13:43:02.175-03:00",
+            "updated_at": "2020-12-05T13:43:02.175-03:00"
+        },
+        {
+            "id": 4,
+            "amount": 592583.0,
+            "approved": false,
+            "payment_id": 1,
+            "external_transaction_id": "fe689c0248a542168ae574461753fbad",
+            "created_at": "2020-12-05T13:43:02.177-03:00",
+            "updated_at": "2020-12-05T13:43:02.177-03:00"
+        },
+        {
+            "id": 5,
+            "amount": 5303342.0,
+            "approved": false,
+            "payment_id": 1,
+            "external_transaction_id": "545e6f5aef144f1b94380465ab936b6e",
+            "created_at": "2020-12-05T13:43:02.179-03:00",
+            "updated_at": "2020-12-05T13:43:02.179-03:00"
+        },
        ...
      ]
 }
