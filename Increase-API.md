@@ -179,3 +179,56 @@ Query parameters
      ]
 }
 ```
+
+## Obtener dinero recibido
+
+- **Método**: GET
+- **URL**: {ambiente}/api/v1/clients/:external_client_id/received_money
+
+<code>curl --location --request GET '{HOST_API}/api/v1/clients/8a67a4bde58e430a8271d80cd148910c/received_money' \
+--header 'Authorization: Bearer TOKEN'</code>
+
+
+#### Ejemplo de respuesta
+```
+{
+    "external_client_id": "8a67a4bde58e430a8271d80cd148910c",
+    "ARS": {
+        "total_amount": 784661444.0,
+        "total_discount": 5006776.0,
+        "total_with_discounts": 779654668.0
+    },
+    "USD": {
+        "total_amount": 0,
+        "total_discount": 0,
+        "total_with_discounts": 0
+    }
+}
+```
+
+
+## Obtener dinero a cobrar
+
+- **Método**: GET
+- **URL**: {ambiente}/api/v1/clients/:external_client_id/money_to_receive
+
+
+<code>curl --location --request GET '{HOST_API}/api/v1/clients/d4fdeb3eb0d947c8ae9b1116fdb1a944/money_to_receive' \
+--header 'Authorization: Bearer TOKEN'</code>
+
+#### Ejemplo de respuesta
+```
+{
+    "external_client_id": "d4fdeb3eb0d947c8ae9b1116fdb1a944",
+    "ARS": {
+        "total_amount": 0,
+        "total_discount": 0,
+        "total_with_discounts": 0
+    },
+    "USD": {
+        "total_amount": 688007924.0,
+        "total_discount": 5414680.0,
+        "total_with_discounts": 682593244.0
+    }
+}
+```
