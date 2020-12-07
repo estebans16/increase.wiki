@@ -44,3 +44,11 @@ Query parameters
 
 }
 ```
+
+## Obtener cliente
+
+- **Método**: GET
+- **URL**: {ambiente}/api/v1/clients/{external_client_id}
+
+<code>curl --location --request GET '{HOST_API}/api/v1/clients/d4fdeb3eb0d947c8ae9b1116fdb1a944' \
+--header 'Authorization: Bearer {TOKEN}'</code>
