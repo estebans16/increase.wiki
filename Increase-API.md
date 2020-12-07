@@ -1,0 +1,46 @@
+# Increase API
+
+<p>Información del servicio de Increase</p>
+
+  - Primero se debe obtener el token.
+  - [Obtener clientes](#obtener-clientes)
+
+##  Headers
+  
+Authorization: Bearer TOKEN
+
+## Obtener clientes
+
+- **Método**: GET
+- **URL**: {ambiente}/api/v1/clients
+
+Query parameters
+| Parameter  | type  | Description   |
+|---|---|---|
+|  fields |  Lista de string | email, first_name, last_name, job country, zip_code, address, phone, external_client_id|
+| page  | Integer  | Nro de pagina   |
+| per_page  | Integer  | Cantidad de elementos por pagina   |
+
+
+<code>curl --location --request GET 'http://{host}/api/v1/clients?page=1&per_page=5&fields=email,external_client_id,id'</code>
+
+#### Ejemplo de respuesta
+```
+{
+    "status": "success",
+    "code": 200,
+    "data": [
+        {
+            "id": 1,
+            "email": "email@fake.domain",
+            "external_client_id": "d4fdeb3eb0d947c8ae9b1116fdb1a944"
+        },
+        {
+            "id": 2,
+            "email": "email2@fake.domain",
+            "external_client_id": "8a67a4bde58e430a8271d80cd148910c"
+        }
+        ...
+
+}
+```
