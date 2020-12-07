@@ -70,3 +70,47 @@ Query parameters
     "updated_at": "2020-12-05T13:43:02.165-03:00"
 }
 ```
+
+## Obtener payments
+
+
+- **Método**: GET
+- **URL**: {ambiente}/api/v1/clients/:external_client_id/payments
+
+<code>curl --location --request GET '{HOST}/api/v1/clients/d4fdeb3eb0d947c8ae9b1116fdb1a944/payments' \
+--header 'Authorization: Bearer TOKEN'</code>
+
+#### Ejemplo de respuesta
+```
+{
+    "status": "success",
+    "code": 200,
+    "data": [
+        {
+            "id": 1,
+            "currency": "USD",
+            "total_amount": 172001981.0,
+            "total_discount": 1353670.0,
+            "total_with_discounts": 170648311.0,
+            "payment_date": "2020-12-11",
+            "client_id": 1,
+            "external_payment_id": "827294fa1b1b42e3bcfd992c1c7b455b",
+            "created_at": "2020-12-05T13:43:02.169-03:00",
+            "updated_at": "2020-12-05T13:43:02.169-03:00"
+        },
+        {
+            "id": 11,
+            "currency": "USD",
+            "total_amount": 172001981.0,
+            "total_discount": 1353670.0,
+            "total_with_discounts": 170648311.0,
+            "payment_date": "2020-12-11",
+            "client_id": 1,
+            "external_payment_id": "827294fa1b1b42e3bcfd992c1c7b455b",
+            "created_at": "2020-12-05T13:44:02.634-03:00",
+            "updated_at": "2020-12-05T13:44:02.634-03:00"
+        }
+       ...
+     ]
+}
+```
