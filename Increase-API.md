@@ -4,6 +4,12 @@
 
   - Primero se debe obtener el token.
   - [Obtener clientes](#obtener-clientes)
+  - [Obtener cliente](#obtener-cliente)
+  - [Obtener payments](#obtener-payments)
+  - [Obtener transacciones](#obtener-transacciones)
+  - [Obtener dinero recibido](#Obtener-dinero-recibido)
+  - [Obtener dinero a cobrar](#Obtener-dinero-a-cobrar)
+
 
 ##  Headers
   
@@ -115,7 +121,7 @@ Query parameters
 }
 ```
 
-## Obtener Transacciones
+## Obtener transacciones
 
 - **Método**: GET
 - **URL**: {ambiente}/api/v1/clients/:external_client_id/payments/:external_paymeny_id/transactions
