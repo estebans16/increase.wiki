@@ -48,7 +48,25 @@ Query parameters
 ## Obtener cliente
 
 - **Método**: GET
-- **URL**: {ambiente}/api/v1/clients/{external_client_id}
+- **URL**: {ambiente}/api/v1/clients/:external_client_id
 
 <code>curl --location --request GET '{HOST_API}/api/v1/clients/d4fdeb3eb0d947c8ae9b1116fdb1a944' \
 --header 'Authorization: Bearer {TOKEN}'</code>
+
+#### Ejemplo de respuesta
+```
+{
+    "id": 1,
+    "email": "ellsworth.douglas@kovacek.com",
+    "first_name": "Arlie",
+    "last_name": "Jerde",
+    "job": "Senior Advertising Architect",
+    "country": "Sweden",
+    "address": "782 Abernathy Crest",
+    "zip_code": "68992",
+    "phone": "931-619-3016",
+    "external_client_id": "d4fdeb3eb0d947c8ae9b1116fdb1a944",
+    "created_at": "2020-12-05T13:43:02.165-03:00",
+    "updated_at": "2020-12-05T13:43:02.165-03:00"
+}
+```
