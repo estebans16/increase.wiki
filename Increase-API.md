@@ -11,10 +11,6 @@
   - [Obtener dinero a cobrar](#Obtener-dinero-a-cobrar)
 
 
-##  Headers
-  
-Authorization: Bearer TOKEN
-
 ## Obtener clientes
 
 - **Método**: GET
@@ -56,8 +52,7 @@ Query parameters
 - **Método**: GET
 - **URL**: {ambiente}/api/v1/clients/:external_client_id
 
-<code>curl --location --request GET '{HOST_API}/api/v1/clients/d4fdeb3eb0d947c8ae9b1116fdb1a944' \
---header 'Authorization: Bearer {TOKEN}'</code>
+<code>curl --location --request GET '{HOST_API}/api/v1/clients/d4fdeb3eb0d947c8ae9b1116fdb1a944'</code>
 
 #### Ejemplo de respuesta
 ```
@@ -83,8 +78,7 @@ Query parameters
 - **Método**: GET
 - **URL**: {ambiente}/api/v1/clients/:external_client_id/payments
 
-<code>curl --location --request GET '{HOST_API}/api/v1/clients/d4fdeb3eb0d947c8ae9b1116fdb1a944/payments' \
---header 'Authorization: Bearer TOKEN'</code>
+<code>curl --location --request GET '{HOST_API}/api/v1/clients/d4fdeb3eb0d947c8ae9b1116fdb1a944/payments'</code>
 
 #### Ejemplo de respuesta
 ```
@@ -126,8 +120,7 @@ Query parameters
 - **Método**: GET
 - **URL**: {ambiente}/api/v1/clients/:external_client_id/payments/:external_paymeny_id/transactions
 
-<code>curl --location --request GET '{HOST_API}/api/v1/clients/d4fdeb3eb0d947c8ae9b1116fdb1a944/payments/827294fa1b1b42e3bcfd992c1c7b455b/transactions' \
---header 'Authorization: Bearer TOKEN'</code>
+<code>curl --location --request GET '{HOST_API}/api/v1/clients/d4fdeb3eb0d947c8ae9b1116fdb1a944/payments/827294fa1b1b42e3bcfd992c1c7b455b/transactions'</code>
 
 #### Ejemplo de respuesta
 
@@ -191,8 +184,7 @@ Query parameters
 - **Método**: GET
 - **URL**: {ambiente}/api/v1/clients/:external_client_id/received_money
 
-<code>curl --location --request GET '{HOST_API}/api/v1/clients/8a67a4bde58e430a8271d80cd148910c/received_money' \
---header 'Authorization: Bearer TOKEN'</code>
+<code>curl --location --request GET '{HOST_API}/api/v1/clients/8a67a4bde58e430a8271d80cd148910c/received_money'</code>
 
 
 #### Ejemplo de respuesta
@@ -219,8 +211,7 @@ Query parameters
 - **URL**: {ambiente}/api/v1/clients/:external_client_id/money_to_receive
 
 
-<code>curl --location --request GET '{HOST_API}/api/v1/clients/d4fdeb3eb0d947c8ae9b1116fdb1a944/money_to_receive' \
---header 'Authorization: Bearer TOKEN'</code>
+<code>curl --location --request GET '{HOST_API}/api/v1/clients/d4fdeb3eb0d947c8ae9b1116fdb1a944/money_to_receive'</code>
 
 #### Ejemplo de respuesta
 ```
